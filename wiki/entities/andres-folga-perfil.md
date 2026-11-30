@@ -15,6 +15,7 @@ pantalla.
 | Edad | 13 años | chat 2026-11-29 |
 | Restricciones de entrenamiento | Ninguna documentada | [salud](../../../health-kb/wiki/entities/andres-folga-salud.md) (sin condiciones crónicas ni alergias conocidas) |
 | Sabe nadar | a confirmar (requisito de las clases de surf) | pendiente |
+| Lugar del verano | Piriapolis, desde después del 18/12/2026 (fecha exacta a confirmar) | chat 2026-11-29 |
 | Instrumento propio | a confirmar (para percusión) | pendiente |
 | Intereses y preferencias | a conocer con Andrés | pendiente |
 

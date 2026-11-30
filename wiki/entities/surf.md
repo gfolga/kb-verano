@@ -5,7 +5,7 @@ sources: [raw/chat/2026-11-29.md]
 updated: 2026-11-29
 ---
 
-**Estado**: pendiente de búsqueda en Piriapolis.
+**Estado**: pendiente de búsqueda en Piriapolis. La estadía empieza después del 18/12/2026 (fecha exacta a confirmar), así que conviene reservar antes de irse.
 
 Idea de Gustavo: clases de surf durante el verano.
 
@@ -17,6 +17,7 @@ Idea de Gustavo: clases de surf durante el verano.
 - Precio y qué incluye (tabla, traje, leash) y forma de pago.
 - Si piden saber nadar.
 - Horarios y tiempo de traslado desde donde se queda la familia.
+- Fechas dentro de la estadía en Piriapolis (desde después del 18/12/2026).
 
 ## Notas
 

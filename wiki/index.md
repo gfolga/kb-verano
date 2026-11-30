@@ -17,7 +17,7 @@ Catálogo de todas las páginas de la wiki, por categoría. Se actualiza en cada
 
 ## Concepts
 
-- [plan-verano-andres.md](concepts/plan-verano-andres.md) — síntesis viva: estado de las actividades, estructura semanal propuesta y decisiones pendientes.
+- [plan-verano-andres.md](concepts/plan-verano-andres.md) — síntesis viva: estado de las actividades, estructura semanal propuesta y decisiones pendientes. Viaje a Piriapolis después del 18/12/2026.
 
 ## Comparisons
 
